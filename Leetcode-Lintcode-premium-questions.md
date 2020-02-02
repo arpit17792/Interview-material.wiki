@@ -84,3 +84,5 @@ Topological sort logic
 ### Largest Plus Sign
 Didn't understand quite well
 
+### Partition to K Equal Sum Subsets
+Good question on dp (0/1 knapsack)
