@@ -88,40 +88,8 @@ Didn't understand quite well
 Good question on dp (0/1 knapsack)
 
 ### BST successor
+https://kennyzhuang.gitbooks.io/leetcode-lock/content/285_inordersuccessor_in_bst.html
+For predecessor same as above but right and left will be interchanged.
 
- public TreeNode inorderSuccessor(TreeNode root, TreeNode p) {
- if (root == null || p == null) {
-     return null;
- }
-
- if (p.right != null) {
-     return findMin(p.right);
- }
-
- // Case 2: p.right == null
- TreeNode succ = null;
- TreeNode q = root;
-
- while (q != null) {
-     if (q.val > p.val) {
-         succ = q;
-         q = q.left;
-     } else if (q.val < p.val) {
-         q = q.right;
-     } else {
-         break;
-     }
- }
-
- return succ;
-}
-
-private TreeNode findMin(TreeNode root) {
- TreeNode p = root;
-
- while (p.left != null) {
-     p = p.left;
- }
-
- return p;
-} }
+### Overlapping and merge intervals
+https://leetcode.com/discuss/interview-question/338948/Facebook-or-Onsite-or-Schedule-of-Tasks
